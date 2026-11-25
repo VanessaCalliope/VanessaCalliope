@@ -16,6 +16,7 @@ I'm a beginner Frontend developer. Since January 2026 I've been actively learnin
 - CSS3
 - JavaScript
 - Git
+- Python
 
 ---
 
