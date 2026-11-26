@@ -16,6 +16,7 @@ Yeni başlayan bir Frontend geliştiricisiyim. Ocak 2026'dan beri "Kodik" uygula
 - CSS3
 - JavaScript
 - Git
+- Python
 
 ---
 
